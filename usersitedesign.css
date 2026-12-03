@@ -1,0 +1,332 @@
+body {
+    background-color: lightgray;
+}
+.dashboard-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.dashboard-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 22px;
+    height: 100%;
+    transition: 0.2s;
+}
+
+.dashboard-card:hover {
+    border-color: #0d6efd;
+    transform: translateY(-3px);
+}
+
+.dashboard-card h5 {
+    color: #0d6efd;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #666666;
+}
+
+.dashboard-title {
+    color: #0d6efd;
+}
+
+.dashboard-button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 16px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.dashboard-button:hover {
+    background-color: #0b5ed7;
+    color: white;
+}
+
+/* =================================
+   BESTCART BUYER DASHBOARD
+================================= */
+
+.bc-dashboard-page {
+    background: #f5f7f6;
+    color: #26352d;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.bc-main-navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e3e9e5;
+    padding: 14px 0;
+}
+
+.bc-brand {
+    color: #176b45 !important;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.bc-main-navbar .nav-link {
+    color: #46564c;
+    font-weight: 600;
+    margin: 0 7px;
+    transition: 0.2s;
+}
+
+.bc-main-navbar .nav-link:hover {
+    color: #168052;
+}
+
+.bc-navbar-account {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.bc-logout-link {
+    color: #c0392b;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bc-logout-link:hover {
+    text-decoration: underline;
+}
+
+/* HOME */
+
+.bc-home-section {
+    padding: 35px 0 20px;
+}
+
+.bc-welcome-panel {
+    background: linear-gradient(120deg, #125b3b, #21865a);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(20, 80, 50, 0.12);
+}
+
+.bc-welcome-panel h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.bc-welcome-panel p {
+    max-width: 650px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+.bc-section-label {
+    color: #279365;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.bc-welcome-panel .bc-section-label {
+    color: #c7f5dc;
+}
+
+.bc-home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.bc-primary-button {
+    background: #187c50;
+    border: 1px solid #187c50;
+    color: white;
+    font-weight: 700;
+    padding: 11px 22px;
+    border-radius: 9px;
+}
+
+.bc-primary-button:hover {
+    background: #105e3b;
+    border-color: #105e3b;
+    color: white;
+}
+
+.bc-secondary-button {
+    background: white;
+    color: #176b45;
+    font-weight: 700;
+    padding: 11px 22px;
+    border-radius: 9px;
+}
+
+.bc-secondary-button:hover {
+    background: #eaf5ee;
+    color: #105e3b;
+}
+
+/* CONTENT SECTIONS */
+
+.bc-content-section {
+    padding: 45px 0 25px;
+    scroll-margin-top: 85px;
+}
+
+.bc-section-heading {
+    margin-bottom: 25px;
+}
+
+.bc-section-heading h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin: 7px 0;
+}
+
+.bc-section-heading p {
+    color: #718077;
+    margin: 0;
+}
+
+/* DASHBOARD CARDS */
+
+.bc-dashboard-card {
+    height: 100%;
+    background: white;
+    border: 1px solid #e5ebe7;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.2s;
+}
+
+.bc-dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(30, 70, 45, 0.08);
+}
+
+.bc-card-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.bc-dashboard-card h5 {
+    font-weight: 750;
+    margin-bottom: 9px;
+}
+
+.bc-dashboard-card p {
+    color: #77847c;
+    margin-bottom: 17px;
+}
+
+.bc-coming-soon {
+    display: inline-block;
+    background: #edf4ef;
+    color: #347653;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 20px;
+}
+
+/* BUY AND CART PLACEHOLDERS */
+
+.bc-placeholder-panel {
+    background: white;
+    border: 1px solid #e5ebe7;
+    border-radius: 17px;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.bc-placeholder-panel h4 {
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.bc-placeholder-panel p {
+    color: #77847c;
+    margin: 0 auto 20px;
+    max-width: 500px;
+}
+
+/* PROFILE */
+
+.bc-profile-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: white;
+    border: 1px solid #e5ebe7;
+    border-radius: 17px;
+    padding: 30px;
+}
+
+.bc-profile-avatar {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f3eb;
+    color: #176b45;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.bc-profile-information {
+    width: 100%;
+}
+
+.bc-profile-information h4 {
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.bc-profile-information > p {
+    color: #77847c;
+}
+
+.bc-profile-detail {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid #e9eeeb;
+    padding: 12px 0;
+}
+
+.bc-profile-detail span {
+    color: #77847c;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .bc-welcome-panel {
+        padding: 35px 25px;
+    }
+
+    .bc-navbar-account {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px;
+        padding: 12px 0;
+    }
+
+    .bc-profile-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}

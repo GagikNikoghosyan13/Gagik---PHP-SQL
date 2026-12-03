@@ -1,0 +1,7 @@
+body {
+    background: linear-gradient(
+        to left,
+        white 5%,
+        gray 100%
+    );
+}

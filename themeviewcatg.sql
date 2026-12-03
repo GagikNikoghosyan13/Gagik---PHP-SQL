@@ -1,0 +1,52 @@
+CREATE TABLE IF NOT EXISTS themes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    slug TEXT NOT NULL UNIQUE,
+    description TEXT,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+INSERT INTO themes (name, slug, description) VALUES
+('Christmas', 'christmas', 'Festive Christmas colors, decorations and winter celebrations.'),
+('Halloween', 'halloween', 'Spooky decorations, pumpkins and Halloween colors.'),
+('Valentine''s Day', 'valentines', 'Romantic colors, hearts and gift-inspired designs.'),
+('Easter', 'easter', 'Pastel colors, spring decorations and Easter celebrations.'),
+('New Year', 'newyear', 'Gold, silver and festive New Year decorations.'),
+('Mother''s Day', 'mothersday', 'Floral decorations and appreciation-inspired designs.'),
+('Father''s Day', 'fathersday', 'Classic designs celebrating fathers.'),
+('Birthday', 'birthday', 'Colorful decorations and birthday celebrations.'),
+('St. Patrick''s Day', 'stpatricks', 'Green decorations and Irish-inspired designs.'),
+('Independence Day', 'independence', 'Patriotic colors and national celebrations.'),
+
+('Spring', 'spring', 'Fresh colors, flowers and spring-inspired designs.'),
+('Summer', 'summer', 'Sunny colors, beaches and summer-inspired designs.'),
+('Autumn', 'autumn', 'Warm colors, falling leaves and autumn decorations.'),
+('Winter', 'winter', 'Cool colors, snow and winter-inspired designs.'),
+('Tropical', 'tropical', 'Tropical colors, palm leaves and exotic designs.'),
+('Snowy', 'snowy', 'Snowflakes, icy colors and snowy landscapes.'),
+('Rainy Day', 'rainy', 'Rain, clouds and calming rainy-day colors.'),
+('Sunset', 'sunset', 'Warm sunset colors and evening-inspired designs.'),
+
+('Black Friday', 'blackfriday', 'Special shopping event with bold promotional designs.'),
+('Cyber Monday', 'cybermonday', 'Technology-inspired shopping event designs.'),
+('Back to School', 'backtoschool', 'School supplies, notebooks and educational designs.'),
+('Clearance Sale', 'clearance', 'Promotional designs for clearance events.'),
+('Flash Sale', 'flashsale', 'Bold designs for limited-time promotions.'),
+('Luxury Week', 'luxuryweek', 'Premium colors and elegant shopping designs.'),
+('Spring Sale', 'springsale', 'Spring-inspired promotional designs.'),
+('Summer Sale', 'summersale', 'Summer-inspired promotional designs.'),
+
+('Minimalist', 'minimalist', 'Simple layouts, clean lines and minimal decorations.'),
+('Luxury', 'luxury', 'Elegant black, gold and premium-inspired designs.'),
+('Pastel', 'pastel', 'Soft pastel colors and gentle visual elements.'),
+('Dark', 'dark', 'Dark backgrounds and contrasting visual elements.'),
+('Retro', 'retro', 'Vintage-inspired colors and nostalgic designs.'),
+('Vintage', 'vintage', 'Classic styling and traditional decorative elements.'),
+('Neon', 'neon', 'Bright neon colors and glowing visual elements.'),
+('Nature', 'nature', 'Natural colors, plants and environmental elements.'),
+('Scandinavian', 'scandinavian', 'Clean layouts, neutral colors and Nordic-inspired designs.'),
+('Industrial', 'industrial', 'Metallic colors, concrete textures and industrial styling.'),
+
+('Gaming', 'gaming', 'Gaming-inspired colors and digital visual elements.'),
+('Futuristic', 'futuristic', 'Modern technology-inspired and futuristic designs.'),
+('Royal', 'royal', 'Royal purple, gold and luxurious decorative elements.'),
+('Armenian Heritage', 'armenian', 'Armenian cultural patterns, colors and heritage-inspired designs.');
